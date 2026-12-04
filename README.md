@@ -17,7 +17,9 @@ cd ProjetHDDL
 
 ## RoadMap
 
-Articles: https://www.sciencedirect.com/science/article/pii/S2666546825000898 
+Articles: 
+- https://www.sciencedirect.com/science/article/pii/S2666546825000898
+- https://arxiv.org/pdf/1708.00489
 
 ### Idée :
 Faire 3 expériences sur différents modèles: 
