@@ -25,7 +25,7 @@ Articles:
 Faire 3 expériences sur différents modèles: 
 - On prend un datatset (MNIST ou Cifar-10), on en garde que {1%, 10%, 20%, 50%, 75%, 90%} du dataset (à adapter  en fonction du nombre d'images dans le dataset) et on entraîne le modèle sur cette partie. On peut ensuite comparer l'accuracy du modèle (précision et recall aussi).
 - On rend différentes classes surreprésentées (que les 2, puis 2 et 3, puis etc jusqu'à avoir tout uniforme) et pareil on entraîne le modèle et on regarde.
-- On peut aussi tester avec un petit dataset divers et un gros dataset peu divers (et un petit pas divers et un gros divers) et regarder.
+- On peut aussi tester avec 4 datasets : un gros divers (beaucoup d'images et classes équilibrées), un gros peu divers (beaucoup d'images mais une ou deux classes majoritaires), un petit divers (peu d'images et classes équilibrées) et petit peu divers (peu d'images et une ou deux classes majoritaires)
 
 On prendrait les modèles vus en cours: CNN, AE, VAE, DINO, GAN, Transformer…
 
@@ -51,3 +51,8 @@ On prendrait les modèles vus en cours: CNN, AE, VAE, DINO, GAN, Transformer…
     - Les différentes performance d’un même modèle en faisant varier la taille et la diversité des dataset
     - Les performances des différents modèles entre eux, pour les même diversité et même taille
 
+
+
+## Notes
+- Peut-être regarder la diversité sous le prisme des augmentations: est-ce faire des augmentations rend le dataset aussi divers que si on ajoute de nouvelles images ?
+- D'autres définitions de 'diversité' ?
