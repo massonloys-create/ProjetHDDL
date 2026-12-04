@@ -21,7 +21,7 @@ Articles: https://www.sciencedirect.com/science/article/pii/S2666546825000898
 
 ### Idée :
 Faire 3 expériences sur différents modèles: 
-- On prend un datatset (MNIST ou Cifar-10), on en garde que {100, 300, 1000, 3000, 10k, 60k} images et on entraîne le modèle sur cette partie. On peut ensuite comparer l'accuracy du modèle (précision et recall aussi).
+- On prend un datatset (MNIST ou Cifar-10), on en garde que {1%, 10%, 20%, 50%, 75%, 90%} du dataset (à adapter  en fonction du nombre d'images dans le dataset) et on entraîne le modèle sur cette partie. On peut ensuite comparer l'accuracy du modèle (précision et recall aussi).
 - On rend différentes classes surreprésentées (que les 2, puis 2 et 3, puis etc jusqu'à avoir tout uniforme) et pareil on entraîne le modèle et on regarde.
 - On peut aussi tester avec un petit dataset divers et un gros dataset peu divers (et un petit pas divers et un gros divers) et regarder.
 
