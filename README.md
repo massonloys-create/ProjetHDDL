@@ -36,11 +36,11 @@ On prendrait les modèles vus en cours: CNN, AE, VAE, DINO, GAN, Transformer…
     - Pour créer de la diversité: CIFAR-10 est evenly balanced donc on peut simplement prendre le même nombre d’individus dans chaque classe
     - Pour créer différentes tailles: prendre une portion plus ou moins grande du dataset
 2. Créer les modèles à comparer (fichier model.py) : 
-- CNN
-- ViT
-- DINO
-- AE (ajouter une couche linéaire pour faire de la classif)
-- VAE (ajouter une couche linéaire pour faire de la classif)
+    - CNN
+    - ViT
+    - DINO
+    - AE (ajouter une couche linéaire pour faire de la classification)
+    - VAE (ajouter une couche linéaire pour faire de la classification)
 3. Entraîner (fichier train.py) les différents modèles
     - Mettre les poids dans un dossier Weights/
     - Mettre les stats d'entraînement dans un dossier Runs/
