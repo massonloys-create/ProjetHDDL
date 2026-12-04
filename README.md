@@ -12,6 +12,7 @@ Projet : Does data diversity matter more than size
 ```bash
 git clone https://github.com/massonloys-create/ProjetHDDL.git
 cd ProjetHDDL
+```
 
 
 ## RoadMap
