@@ -33,7 +33,7 @@ def display_stats(dataset, name):
 
     print(f"\nTaille d'une image : {dataset[0][0].size}")
 
-def display_hist(dataset_OG, dataset_custom):
+def display_hist(dataset_OG, dataset_custom, indices):
     original_counts = np.bincount(
         np.array(dataset_OG.targets),
         minlength=10
@@ -81,6 +81,6 @@ if __name__ == "__main__":
     display_stats(mnist, "MNIST ORIGINAL")
     display_stats(mnist_custom, "MNIST CUSTOM")
 
-    display_hist(mnist, mnist_custom)
+    display_hist(mnist, mnist_custom, indices)
 
     
