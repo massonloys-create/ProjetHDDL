@@ -2,6 +2,7 @@ from torchvision.datasets import MNIST
 import numpy as np
 import matplotlib.pyplot as plt
 from . import dataset_creator
+import torch
 
 
 def display_stats(dataset, name):
