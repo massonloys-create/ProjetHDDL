@@ -18,7 +18,7 @@ class ConvNet(nn.Module):
 
         self.classifier = nn.Sequential(
             nn.Flatten(),
-            nn.Linear(64 * 12 * 12, 128),
+            nn.Linear(64 * 12 * 12, 128), #Changer ça pour que ca prenne bien des datasets avec des images autre que 28x28!
             nn.ReLU(),
             nn.Dropout(0.5),
             nn.Linear(128, N_classes),
@@ -28,3 +28,6 @@ class ConvNet(nn.Module):
         x = self.features(x)
         x = self.classifier(x)
         return x
+
+
+# Il faut rendre dynamique la taille de l'image dans notre CNN, ici elle est bloquée à 28x28
