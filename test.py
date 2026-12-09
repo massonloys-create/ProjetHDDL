@@ -1,7 +1,7 @@
 from torchvision.datasets import MNIST
 import numpy as np
 import matplotlib.pyplot as plt
-from . import dataset_creator
+from .dataset_creator import custom_dataset
 import torch
 
 
