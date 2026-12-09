@@ -3,24 +3,6 @@ import numpy as np
 import matplotlib.pyplot as plt
 from . import dataset_creator
 
-# Chargement du dataset original
-mnist = MNIST(
-    root="./data",
-    train=True,
-    download=True
-)
-
-
-# Création du dataset personnalisé
-ratio = 0.1
-
-mnist_custom, indices = custom_dataset(
-    source=mnist,
-    ratio=ratio,
-    keep_prop=True,
-    dom_class=[3,4],
-    seed=42
-)
 
 def display_stats(dataset, name):
     if isinstance(dataset, torch.utils.data.Subset):
@@ -50,30 +32,49 @@ def display_stats(dataset, name):
 
     print(f"\nTaille d'une image : {dataset[0][0].size}")
 
-display_stats(mnist, "MNIST ORIGINAL")
-display_stats(mnist_custom, "MNIST CUSTOM")
+if __name__ == "__main__":
+    # Chargement du dataset original
+    mnist = MNIST(
+        root="./data",
+        train=True,
+        download=True
+    )
 
-original_counts = np.bincount(
-    np.array(mnist.targets),
-    minlength=10
-)
 
-custom_counts = np.bincount(
-    np.array(mnist_custom.dataset.targets)[indices],
-    minlength=10
-)
+    # Création du dataset personnalisé
+    ratio = 0.1
 
-x = np.arange(10)
-width = 0.35
+    mnist_custom, indices = custom_dataset(
+        source=mnist,
+        ratio=ratio,
+        keep_prop=True,
+        dom_class=[3,4],
+        seed=42
+    )
+    display_stats(mnist, "MNIST ORIGINAL")
+    display_stats(mnist_custom, "MNIST CUSTOM")
 
-plt.figure(figsize=(12, 5))
+    original_counts = np.bincount(
+        np.array(mnist.targets),
+        minlength=10
+    )
 
-plt.bar(x - width/2, original_counts, width, label="Original")
-plt.bar(x + width/2, custom_counts, width, label="Custom")
+    custom_counts = np.bincount(
+        np.array(mnist_custom.dataset.targets)[indices],
+        minlength=10
+    )
 
-plt.xticks(x, mnist.classes, rotation=45)
-plt.ylabel("Nombre d'images")
-plt.title("Comparaison de la distribution des classes")
-plt.legend()
-plt.tight_layout()
-plt.show()
+    x = np.arange(10)
+    width = 0.35
+
+    plt.figure(figsize=(12, 5))
+
+    plt.bar(x - width/2, original_counts, width, label="Original")
+    plt.bar(x + width/2, custom_counts, width, label="Custom")
+
+    plt.xticks(x, mnist.classes, rotation=45)
+    plt.ylabel("Nombre d'images")
+    plt.title("Comparaison de la distribution des classes")
+    plt.legend()
+    plt.tight_layout()
+    plt.show()
