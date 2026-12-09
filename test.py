@@ -1,7 +1,7 @@
 from torchvision.datasets import MNIST
 import numpy as np
 import matplotlib.pyplot as plt
-import dataset_creator
+from . import dataset_creator
 
 # Chargement du dataset original
 mnist = MNIST(
