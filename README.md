@@ -50,7 +50,7 @@ On prendrait les modèles vus en cours: CNN, AE, VAE, DINO, GAN, Transformer…
 5. Comparer : 
     - Les différentes performance d’un même modèle en faisant varier la taille et la diversité des dataset
     - Les performances des différents modèles entre eux, pour les même diversité et même taille
-
+6. User d'une base bibliographiue pour expliquer les différences de robustesses des différents modèles.
 
 
 ## Notes
